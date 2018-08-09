@@ -1,9 +1,27 @@
 # Config
 
-## Testing 1
+## Account
+### GameTitle
+Used to set the game title.
 
+### GameType
+Possible values:
+- DEFAULT
+- STREAMING
+- LISTENING
+- WATCHING
 
-## Testing 2
+### OnlineStatus
+Possible values:
+- ONLINE
+- IDLE
+- DO_NOT_DISTURB
+- INVISIBLE
+- OFFLINE
+- UNKNOWN
 
-
-### Testing 3
+### SpeakingMode
+Possible values:
+- VOICE
+- SOUNDSHARE
+- PRIORITY
